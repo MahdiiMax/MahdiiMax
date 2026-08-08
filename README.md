@@ -1,7 +1,8 @@
-<h1 align="center">Hi 👋, I'm Mahdi Sadeghi</h1>
-<h3 align="center">A Junior PHP & Laravel Developer | Passionate About Modern Web Development & Continuous Learning</h3>
+<h1 align="center">Hi 👋, I'm Mahdi Sadeghi</h1></br>
+<h3 align="center">A Junior PHP & Laravel Developer | Passionate About Modern Web Development & Continuous Learning</h3></br>
 
-## My Skill Set  
+## 💻 My Skill Set  
+<div align="center">
 <table><tr><td valign="top" width="33%">
 
 
@@ -45,9 +46,9 @@
 </td></tr></table>  
 
 <br/>  
+</div>
 
-
-## Connect with me  
+## 📫 Connect with me  
 <div align="center">
 <a href="https://github.com/MahdiiMax" target="_blank">
 <img src="https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white" alt="github" style="margin-bottom: 5px;" />
@@ -59,3 +60,11 @@
 <img src="https://img.shields.io/badge/Email-mahdisadeghi.max%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
 </div>  
+</br>
+
+## 🚀 GitHub Stats:
+<div align="center">
+<a href="https://git.io/streak-stats">
+<img src="https://streak-stats.demolab.com?user=MahdiiMAx&theme=git-dark&border_radius=5&date_format=M%20j%5B%2C%20Y%5D&card_width=500" alt="GitHub Streak" />
+</a>
+</div>
